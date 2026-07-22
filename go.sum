@@ -1423,6 +1423,8 @@ github.com/cosmos/gogogateway v1.2.0 h1:Ae/OivNhp8DqBi/sh2A8a1D0y638GpL3tkmLQAiK
 github.com/cosmos/gogogateway v1.2.0/go.mod h1:iQpLkGWxYcnCdz5iAdLcRBSw3h7NXeOkZ4GUkT+tbFI=
 github.com/cosmos/gogoproto v1.7.0 h1:79USr0oyXAbxg3rspGh/m4SWNyoz/GLaAh0QlCe2fro=
 github.com/cosmos/gogoproto v1.7.0/go.mod h1:yWChEv5IUEYURQasfyBW5ffkMHR/90hiHgbNgrtp4j0=
+github.com/cosmos/iavl v1.2.2 h1:qHhKW3I70w+04g5KdsdVSHRbFLgt3yY3qTMd4Xa4rC8=
+github.com/cosmos/iavl v1.2.2/go.mod h1:GiM43q0pB+uG53mLxLDzimxM9l/5N9UuSY3/D0huuVw=
 github.com/cosmos/ibc-go/modules/capability v1.0.1 h1:ibwhrpJ3SftEEZRxCRkH0fQZ9svjthrX2+oXdZvzgGI=
 github.com/cosmos/ibc-go/modules/capability v1.0.1/go.mod h1:rquyOV262nGJplkumH+/LeYs04P3eV8oB7ZM4Ygqk4E=
 github.com/cosmos/ics23/go v0.11.0 h1:jk5skjT0TqX5e5QJbEnwXIS2yI2vnmLOgpQPeM5RtnU=
@@ -2043,8 +2045,6 @@ github.com/mocachain/moca-cosmos-sdk/x/nft v1.2.0-rc0.0.20260320043122-0edb2e9d6
 github.com/mocachain/moca-cosmos-sdk/x/nft v1.2.0-rc0.0.20260320043122-0edb2e9d600f/go.mod h1:lvcTbcoCmf5x76j7Cn1+1DM2BX8NCbzskc6DkJv62Sw=
 github.com/mocachain/moca-cosmos-sdk/x/tx v1.2.0-rc0.0.20260320043122-0edb2e9d600f h1:kAvsmpNFeUmsbNG0jvLC1a3wjTrhM6n+neAUgj1KiTQ=
 github.com/mocachain/moca-cosmos-sdk/x/tx v1.2.0-rc0.0.20260320043122-0edb2e9d600f/go.mod h1:BzadNhNv2oz9xhBOi7Zo7j86QpJvYAo/T1bgT4JmeuY=
-github.com/mocachain/moca-iavl v1.2.0-rc0.0.20260318093905-7d754d41e8e9 h1:p6kktdDRLMDsQe16y6J5Wm8y0zgg4WgJNAGCZ071Ec4=
-github.com/mocachain/moca-iavl v1.2.0-rc0.0.20260318093905-7d754d41e8e9/go.mod h1:llfcEJML+85FDrd1XlU6YRa7tFnyPYK/T04iOSXe+1I=
 github.com/mocachain/moca-ibc-go/v10 v10.2.0-rc0.0.20260320043125-89f62f919f39 h1:uoGjNgDGQOtpAlNt4ix4KZmTRkJ9koNh4FLh1igNJ10=
 github.com/mocachain/moca-ibc-go/v10 v10.2.0-rc0.0.20260320043125-89f62f919f39/go.mod h1:M9ckp5qY21Kz1kCvFFEF735KXYAbP+O53CbJgtmvzqc=
 github.com/mocachain/moca/v12 v12.2.0-rc4.0.20260320060615-9f8f08384ec3 h1:jJwGt/OiE3v/jF1rQ0XQN8J+IaO7wnbnvmGo0jd7czI=
