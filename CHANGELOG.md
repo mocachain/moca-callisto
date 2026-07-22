@@ -33,6 +33,7 @@
 - ([\#491](https://github.com/forbole/bdjuno/pull/491)) Add host address to Hasura actions
 
 ### Dependencies
+- Dropped moca-iavl replace in favor of upstream cosmos/iavl (fork archived)
 - ([\#462](https://github.com/forbole/bdjuno/pull/462)) Updated Juno to `v3.4.0`
 
 ## Version v3.2.0
